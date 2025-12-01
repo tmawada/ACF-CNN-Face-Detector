@@ -1,0 +1,12 @@
+Dataset Statistics
+==================================================
+
+Total samples: 1000
+Positive samples (faces): 500
+Negative samples (non-faces): 500
+Shape: (1000, 3, 64, 64)
+Data type: float32
+Min value: 0.0000
+Max value: 1.0000
+Mean value: 0.4234
+Std value: 0.2635
